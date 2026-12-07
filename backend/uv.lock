@@ -436,11 +436,11 @@ wheels = [
 
 [[package]]
 name = "types-polib"
-version = "1.2.0.20261122"
+version = "1.2.0.20261202"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/55/1e/373b395c0ac6341746edad4b7468c456d86a7f663fdbd96a97afefc31a65/types_polib-1.2.0.20261122.tar.gz", hash = "sha256:a0162cbaba9eed214879570a251be9d489da07a1b172703376f12a8bdb4cb7e5", size = 9735, upload-time = "2026-11-22T08:59:43.145Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/cd/a0/4c24907cbe0a709a5c4f9f2dbf555ce75580d194aed2c3660ffbef8352f3/types_polib-1.2.0.20261202.tar.gz", hash = "sha256:d10cae3359b3e08c262f5ea16511a8521074529d388d2812ebca262b2851473a", size = 9769, upload-time = "2026-12-02T23:28:51.563Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/e2/c0/ee468dd3bd65566f58423e941192c2f8bbd5b715f0fdbb52a799e9f8260d/types_polib-1.2.0.20261122-py3-none-any.whl", hash = "sha256:1f03ed5b401c14dce8688e5ec4b036dd89f00158cd22bcafec06547b60bfbedc", size = 8782, upload-time = "2026-11-22T08:59:41.952Z" },
+    { url = "https://files.pythonhosted.org/packages/cd/1f/afe14650f3e2c1625728139a0bcf90e1e414db8783408bf9cbefaabf9396/types_polib-1.2.0.20261202-py3-none-any.whl", hash = "sha256:701497059e081bab409d7453e6ee3fa65c1fde59c7bd1564761656739e8ccca9", size = 8787, upload-time = "2026-12-02T23:28:50.788Z" },
 ]
 
 [[package]]
