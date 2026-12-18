@@ -22,26 +22,26 @@
     "chart.js": "^4.6.3",
     "chartjs-adapter-date-fns": "^3.0.0",
     "date-fns": "^4.4.0",
-    "lucide-react": "^1.91.0",
+    "lucide-react": "^1.92.0",
     "react": "^19.3.1",
     "react-chartjs-2": "^6.0.0",
     "react-dom": "^19.3.1"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.10",
+    "@biomejs/biome": "^2.6.11",
     "@lingui/cli": "^6.13.0",
     "@lingui/vite-plugin": "^6.13.0",
     "@tailwindcss/vite": "^4.3.5",
     "@testing-library/react": "^16.3.3",
     "@types/node": "^26.6.12",
-    "@types/react": "^19.3.3",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "@vite-pwa/assets-generator": "^2.0.0",
     "@vitejs/plugin-react": "^6.3.1",
-    "jsdom": "^31.2.0",
+    "jsdom": "^31.3.0",
     "tailwindcss": "^4.3.5",
     "typescript": "~7.0.2",
-    "vite": "^8.4.2",
+    "vite": "^8.4.3",
     "vitest": "^5.1.2"
   }
 }
