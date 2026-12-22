@@ -3,7 +3,7 @@
 # Built for amd64/arm64 by .github/workflows/ci.yml; locally: `docker compose build`.
 
 # Static assets are platform independent: build them once on the host arch, never under QEMU.
-FROM --platform=$BUILDPLATFORM oven/bun:1.4-slim AS frontend
+FROM --platform=$BUILDPLATFORM oven/bun:1.5-slim AS frontend
 WORKDIR /src
 COPY frontend/package.json frontend/bun.lock ./
 RUN --mount=type=cache,target=/root/.bun/install/cache bun install --frozen-lockfile
